@@ -1,0 +1,676 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Fix versions,Components,Components,Components,Due date,Votes,Labels,Labels,Labels,Description,Environment,Watchers,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Inward issue link (Blocks),Outward issue link (Blocks),Inward issue link (Defect),Inward issue link (Defect),Outward issue link (Defect),Outward issue link (Defect),Inward issue link (Relates),Outward issue link (Relates),Inward issue link (Test),Inward issue link (Test),Inward issue link (Test),Inward issue link (Test),Inward issue link (Test),Inward issue link (Test),Inward issue link (Test),Outward issue link (Test),Outward issue link (Test),Custom field (Actual end),Custom field (Actual start),Custom field (Approvals),Custom field (Begin Date),Custom field (Category),Custom field (Change reason),Custom field (Change risk),Custom field (Change type),Custom field (Development),Custom field (End Date),Custom field (Epic Color),Custom field (Epic Name),Custom field (Epic Status),Custom field (Flagged),Custom field (Focus Areas),Custom field (Goals),Custom field (Impact),Custom field (Issue color),Custom field (Locked forms),Custom field (Open forms),Custom field (Project overview key),Custom field (Project overview status),Custom field (Rank),Custom field (Request Type),Custom field (Request participants),Custom field (Revision),Satisfaction rating,Custom field (Satisfaction date),Custom field (Sentiment),Sprint,Custom field (Start date),Custom field (Story Points),Custom field (Story point estimate),Custom field (Submitted forms),Custom field (Target end),Custom field (Target start),Custom field (Team),Custom field (Total forms),Custom field (Vulnerability),Custom field (Work category),Custom field ([CHART] Date of First Response),Custom field ([CHART] Time in Status),Parent,Parent key,Parent summary,Status Category,Status Category Changed
+"Test As a visitor, I can check the book store Newsletter subscription",XSP-76,12050,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,02/Sep/25 5:40 PM,02/Sep/25 5:40 PM,02/Sep/25 5:40 PM,,,,,,,0,,,,,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@2c2013d1,,,,,,,,,,,,,,,,,,,,0|i003vb:,,,,,,,,,,,,,,,,,,,,,,,To Do,02/Sep/25 5:40 PM
+Ad-hoc execution for XSP-73,XSP-75,12049,Test Execution,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,02/Sep/25 4:21 PM,02/Sep/25 4:21 PM,,,,,,,,0,,,,,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@4a695570,,,,,,,,,,,,,,,,,,,,0|i003v3:,,,,,,,,,,,,,,,,,,,,,,,To Do,02/Sep/25 4:21 PM
+The visitors can subscribe the book store Newseltter,XSP-74,12048,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Low,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,02/Sep/25 4:09 PM,02/Sep/25 4:46 PM,02/Sep/25 4:45 PM,,r1.1,,,,,0,,,,,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,,,,,,,,,,,,,,,XSP-73,,,,,,,,,XSP-58,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@c9eab80,,,,,,,,,,,,,,,,,,,,0|i003uv:,,,,,,,,,,,,,,,,,,,,,,,To Do,02/Sep/25 4:09 PM
+"Test As a visitor, I can manage the book store Newsletter subscription",XSP-73,12047,Test,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,02/Sep/25 4:02 PM,02/Sep/25 4:46 PM,02/Sep/25 5:30 PM,,,,,,,0,,,,,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,,,,,,,,,,,XSP-58,,,,,XSP-74,,,,,,,,XSP-58,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@3bf8bbf9,,,,,,,,,,,,,,,,,,,,0|i003un:,,,,,,,,,,,,,,,,,,,,,,,In Progress,02/Sep/25 4:42 PM
+Test execution for  XSP Sprint 2,XSP-72,12046,Test Execution,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,02/Sep/25 3:18 PM,02/Sep/25 3:18 PM,,,,,,,,0,,,,To follow up the progress of testing,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@3e350bb2,,,,,,,,,,,,,,,,,,,,0|i003uf:,,,,,,,XSP Sprint 2,,,,,,,,,,,,,,,,To Do,02/Sep/25 3:18 PM
+FW 2.0.0,XSP-71,12045,Test Plan,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,02/Sep/25 3:09 PM,02/Sep/25 3:09 PM,,,,,,,,0,,,,"1.Basic function test
+
+2.Full function test",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@610ed837,,,,,,,,,,,,,,,,,,,,0|i003u7:,,,,,,,XSP Sprint 2,,,,,,,,,,,,,,,,To Do,02/Sep/25 3:09 PM
+Broadcast mode,XSP-70,12044,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,02/Sep/25 3:03 PM,02/Sep/25 3:23 PM,,,,,,,,0,,,,"1.Unplug the DUT power cable
+2.Click the ""Listen to Broadcast"" in the Marshall Bluetooth app.
+3.Find HEDDON in the list.
+
+expected behaviour:DUT enters Broadcast OFF mode.Unable to search for DUT in the “Listen to Broadcast” interface.
+",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,XSP-66,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@440ca6ad,,,,,,,,,,,,,,,,,,,,0|i003tz:,,,,,,,XSP Sprint 2,,,,,,,,,,,,,,,,To Do,02/Sep/25 3:03 PM
+Check for LED changes,XSP-69,12043,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,02/Sep/25 3:02 PM,02/Sep/25 3:54 PM,03/Sep/25 9:38 AM,,,,,,,0,,,,,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,XSP-66,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@23dea198,,,,,,,,,,,,,,,,,,,,0|i003tr:,,,,,,,XSP Sprint 2,,,,,,,,,,,,,,,,To Do,02/Sep/25 3:02 PM
+Customer test 1 is failed,XSP-68,12042,Bug,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,High,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,02/Sep/25 2:39 PM,02/Sep/25 2:39 PM,02/Sep/25 2:39 PM,,r1.1,,,,,0,Internal,,,,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,,,,,,,,,,,XSP-59,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@546cbbdf,,,,,,,,,,,,,,,,,,,,0|i003tj:,,,,,,,,,,,,,,,,,,,,,,,To Do,02/Sep/25 2:39 PM
+LE audio BMS,XSP-67,12041,Epic,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,02/Sep/25 1:44 PM,02/Sep/25 1:46 PM,02/Sep/25 2:32 PM,,,,,,,0,,,,,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@17e2336d,,,,,,,,,,,,,,,,,,,,0|i003tb:,,,,,,,XSP Sprint 2,,,,,,,,,,,,,,,,To Do,02/Sep/25 1:44 PM
+Broadcasting mode checking,XSP-66,12039,Precondition,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,02/Sep/25 12:02 PM,02/Sep/25 3:42 PM,02/Sep/25 2:47 PM,,,,,,,1,LE,,,"Broadcast active to Broadcast off(power off)
+
+1.DUT is connected to the WiFi.
+2.DUT connect to a speaker (HESTON 120) via RCA out.
+[3. In|http://3.In] the WIFI mode, perform the ""Start playing music"" operation on the input device.
+4.DUT is in Broadcast active mode.
+5.BMR speaker (Homeline lll and Emberton lll) connect to Marshall Bluetooth app.
+
+6.xxxxx",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-69,XSP-70,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@6e770991,,,,,,,,,,,Impediment,,,,,,,,,0|i003t3:,,,,,,,XSP Sprint 2,,,,,,,,,,,,,12041,XSP-67,LE audio BMS,To Do,02/Sep/25 12:02 PM
+Book store Newsletter subscription tests,XSP-65,12036,Test Set,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Low,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,02/Sep/25 11:01 AM,02/Sep/25 11:01 AM,02/Sep/25 11:27 AM,,,,,,10/Sep/25 12:00 AM,0,,,,,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@706e44bf,,,,,,,,,,,,,,,,,,,,0|i003sf:,,,,,,,,02/Sep/25 12:00 AM,,,,,,,,,,,,,,,To Do,02/Sep/25 11:01 AM
+PaymentTest_2_PayPal is failed,XSP-64,12035,Sub-task,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,02/Sep/25 10:25 AM,02/Sep/25 2:36 PM,02/Sep/25 2:36 PM,,r1.1,,,,,0,,,,,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,,,,,,,,,,,XSP-62,XSP-3,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@61ce3052,,,,,,,,,,,,,,,,,,,,0|i003s7:,,,,,,,Sprint 1,,,,,,,,,,,,,11843,XSP-22,"As a guest or registered user, I can pay and complete the purchase",To Do,02/Sep/25 10:25 AM
+Data-driven manual test for account creation is failed,XSP-63,12033,Test Execution,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,02/Sep/25 10:21 AM,02/Sep/25 10:21 AM,02/Sep/25 10:22 AM,,r1.1,,,,,0,,,,,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,,,,,,,,,,,XSP-62,XSP-54,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@150d123f,,,,,,,,,,,,,,,,,,,,0|i003rz:,,,,,,,Sprint 1,,,,,,,,,,,,,11825,XSP-4,Checkout Feature,To Do,02/Sep/25 10:21 AM
+Test Execution for Test Plan XSP-60,XSP-62,12031,Test Execution,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,02/Sep/25 10:05 AM,02/Sep/25 10:25 AM,02/Sep/25 2:37 PM,,r1.1,,,,,0,,,,,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,,,,,,,,,,,,,XSP-63,XSP-64,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@2b0a7851,,,,,,,,,,,,,,,,,,,,0|i003rj:,,,,,,,,,,,,,,,,,,,,,,,To Do,02/Sep/25 10:05 AM
+For the 1st to test customer functions,XSP-61,12026,Test Execution,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,01/Sep/25 4:34 PM,01/Sep/25 4:34 PM,02/Sep/25 9:18 AM,,,,,,,0,,,,,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@6d94137b,,,,,,,,,,,,,,,,,,,,0|i003qf:,,,,,,,,,,,,,,,,,,,,,,,To Do,01/Sep/25 4:34 PM
+To test all the payment functions,XSP-60,12024,Test Plan,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,01/Sep/25 3:51 PM,01/Sep/25 3:51 PM,03/Sep/25 10:02 AM,,r1.1,,,,,0,,,,,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@170521d9,,,,,,,,,,,,,,,,,,,,0|i003pz:,,,,,,,,,,,,,,,,,,,,,,,To Do,01/Sep/25 3:51 PM
+Customer test 1,XSP-59,12019,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,01/Sep/25 3:07 PM,02/Sep/25 2:39 PM,03/Sep/25 10:05 AM,,r1.1,,,,,0,MVP,,,,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,,,,,,,,,XSP-54,,,,XSP-68,,XSP-9,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@754cd89d,,,,,,,,,,,,,,,,,,,,0|i003ov:,,,,,,,,,,,,,,,,,,,,,,,To Do,01/Sep/25 3:07 PM
+reading document to understand what is Jira,MT-4,11972,Sub-task,In Progress,MT,Madara Templete,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,,,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,26/Aug/25 3:36 PM,26/Aug/25 3:38 PM,,,,,,,,0,,,,,,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@3838816d,,,,,,,,,,,,,,,,,,,,0|i003en:,,,,,,,,,,,,,,,,,,,,11968,MT-2,to briefly understand what is Scrum,In Progress,26/Aug/25 3:38 PM
+search on internet to understand the concept of Scrum,MT-3,11970,Sub-task,Selected for Development,MT,Madara Templete,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,26/Aug/25 3:34 PM,26/Aug/25 3:38 PM,,,,,,,,0,,,,,,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@373a630f,,,,,,,,,,,,,,,,,,,,0|i003ef:,,,,,,,,26/Aug/25 12:00 AM,,,,,,,,,,,,11968,MT-2,to briefly understand what is Scrum,To Do,26/Aug/25 3:34 PM
+to briefly understand what is Scrum,MT-2,11968,Story,Selected for Development,MT,Madara Templete,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,26/Aug/25 3:28 PM,26/Aug/25 3:38 PM,,,,,,,,0,,,,,,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@3649966c,,,,,,,,,,,,,,,,,,,,0|i003e7:,,,,,,,,26/Aug/25 12:00 AM,,,,,,,,,,,,11966,MT-1,scrum process learning,To Do,26/Aug/25 3:28 PM
+scrum process learning,MT-1,11966,Epic,Backlog,MT,Madara Templete,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,26/Aug/25 3:24 PM,26/Aug/25 3:24 PM,02/Sep/25 11:28 AM,,,,,,29/Aug/25 12:00 AM,0,,,,create  EPIC for Scrum learning process,,Jimmy.Zhong,712020:58cc260b-66da-4ac4-98f4-779f8dfcb654,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@f1de10a,,,,,,,,ghx-label-6,,To Do,,,,,green,,,,,0|i003dz:,,,,,,,,,,,,,,,,,,,,,,,To Do,26/Aug/25 3:24 PM
+"As a visitor, I can manage the book store Newsletter subscription",XSP-58,11879,Story,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,21/Aug/25 3:40 PM,02/Sep/25 4:09 PM,02/Sep/25 4:11 PM,,r1,,,,,0,,,,,,Julie.Xie,712020:7e298b71-bede-4d9b-b619-ff2d8e946c86,,,,,,,,,,,,,XSP-73,,,,XSP-73,XSP-74,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@5fbc3fbe,,,,,,,,,,,,,,,,,,,,0|i0030v:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 3:40 PM
+Payment options Generic Test Execution,XSP-57,11878,Test Execution,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,02/Sep/25 9:20 AM,,,,,,,0,,,,"A Test Execution is an issue type that aggregates a user-determined collection of Tests. It monitors and verifies if those Tests are working as expected in a target context and environment. Through the Overall Execution Status, updated as each test is being performed, the user is informed about the progress of the Test Execution, including which tests passed, failed, are being executed or waiting to be performed.
+
+An association between a Test Execution issue and a Test issue is called a *Test Run.* Hence, a Test Execution is composed of a list of Test Runs.
+
+A Test Execution issue can be assigned to a Tester. It is also possible to assign individual Test Runs to several Testers. ",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@7a8bcc28,,,,,,,,,,,,,,,,,,,,0|i0030n:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Basic manual test 1 for guest navigation to the home page,XSP-56,11877,Test,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,01/Sep/25 3:01 PM,02/Sep/25 5:33 PM,,r1,UI,,,,0,UX,,,"*Objective:* Verify that guests can successfully navigate to the home page, ensuring a seamless and user-friendly experience.
+
+*Test Steps:*
+
+# *Open Google Chrome*
+# *Navigate to the Website:*
+#* Enter the website URL in the address bar.
+# *Home Page Display:*
+#* Observe the initial display of the home page.
+#* Verify that the home page is visually appealing, with relevant content and a clear layout.
+
+*Expected Results:*
+
+* The home page is displayed without errors.
+* Navigation elements are functional and lead to the intended destinations.
+* The home page loads within an acceptable timeframe.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-24,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@1a165e4,,,,,,,,,,,,,,,,,,,,0|i0030f:,,,,,,,,,,,,,,,,,,,,,,,In Progress,21/Aug/25 12:20 PM
+Basic manual test 2 for guest navigation to the home page,XSP-55,11876,Test,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,03/Sep/25 10:05 AM,,r1,UI,,,,0,UX,,,"*Objective:* Verify that guests can successfully navigate to the home page, ensuring a seamless and user-friendly experience.
+
+*Test Steps:*
+
+# *Open Microsoft Edge*
+# *Navigate to the Website:*
+#* Enter the website URL in the address bar.
+# *Home Page Display:*
+#* Observe the initial display of the home page.
+#* Verify that the home page is visually appealing, with relevant content and a clear layout.
+
+*Expected Results:*
+
+* The home page is displayed without errors.
+* Navigation elements are functional and lead to the intended destinations.
+* The home page loads within an acceptable timeframe.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-24,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@2c41587c,,,,,,,,,,,,,,,,,,,,0|i00307:,,,,,,,,,,,,,,,,,,,,,,,In Progress,21/Aug/25 12:20 PM
+Data-driven manual test for account creation,XSP-54,11875,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,02/Sep/25 10:21 AM,03/Sep/25 9:46 AM,,r1,Functional,UI,,,0,UX,,,"*Objective:* Verify the accuracy and reliability of the account creation functionality by testing it with various sets of data.
+
+*Test Steps:*
+
+# Navigate to the store home page.
+# Navigate to the account creation page.
+# Input the test data based on the selected test scenario.
+# Submit the account creation form.
+# Verify the expected outcome:
+#* Successful account creation (for positive test cases).
+
+*Expected Results:*
+
+* Successfully land on the store home page.
+* Successful account creation for valid data.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,XSP-59,,,XSP-63,,,,,,,,,,,XSP-23,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@5021d8b9,,,,,,,,,,,,,,,,,,,,0|i002zz:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Modular manual test for account management,XSP-53,11874,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1,Functional,UI,,,0,UX,,,"*Objective:* Verify the functionality of the account management module, ensuring users can perform essential actions related to their accounts.
+
+*Test Steps:*
+
+# *Data-driven manual test for account creation:*
+## Navigate to the store home page.
+## Navigate to the account creation page.
+## Input the test data based on the selected test scenario.
+## Submit the account creation form.
+## Verify the expected outcome:
+##* Successful account creation (for positive test cases).
+# *Edit Account Details:*
+#* Navigate to the account details editing section.
+#* Modify one or more account details (e.g., change email address or update profile information).
+#* Save the changes.
+#* Verify that the changes are reflected in the account details.
+
+*Expected Results:*
+
+* Successfully land on the store home page.
+* Successful account creation for valid data.
+* Successful editing of account details with proper reflection.
+* Successful password change and subsequent login with the new password.
+* Successful logout and redirection to the home page.
+
+{color:#36b37e}*Within this test we are using Test Case Versioning.*{color}
+
+Test cases evolve when requirements change, or improvements are made to the application under test. Although Xray logs test specification changes in the Jira history, it is not easy to revert to a specific test case version. With Test case versioning, you can now create multiple versions of the same Test allowing you to:
+
+* Mark specific milestones of the Test with versions
+* View all previous Test versions and revert to a particular version if needed.
+* Have multiple active versions simultaneously, *even of different Test Types*, as you can execute them all independently.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-25,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@75fcbef,,,,,,,,,,,,,,,,,,,,0|i002zr:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Cucumber Scenario test for viewing product information,XSP-52,11873,Test,Done,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,Done,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,21/Aug/25 12:20 PM,r1,Functional,UI,,,0,MVP,UX,,"(Cucumber is a tool that executes plain-text functional descriptions as automated tests. The language that Cucumber understands is called *Gherkin*, which is a business-readable, domain-specific language that describes the software’s behavior without detailing how that behavior is implemented.)",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-19,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@3bd869d5,,,,,,,,,,,,,,,,,,,,0|i002zj:,,,,,,,,,,,,,,,,,,,10035_*:*_1_*:*_0_*|*_10630_*:*_1_*:*_436,,,,Done,21/Aug/25 12:20 PM
+Data-driven Cucumber Scenario test for viewing product information,XSP-51,11872,Test,Done,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,Done,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,21/Aug/25 12:20 PM,r1,Functional,UI,,,0,MVP,UX,,"(Cucumber is a tool that executes plain-text functional descriptions as automated tests. The language that Cucumber understands is called *Gherkin*, which is a business-readable, domain-specific language that describes the software’s behavior without detailing how that behavior is implemented.)",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-19,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@4d496636,,,,,,,,,,,,,,,,,,,,0|i002zb:,,,,,,,,,,,,,,,,,,,10035_*:*_1_*:*_0_*|*_10630_*:*_1_*:*_480,,,,Done,21/Aug/25 12:20 PM
+Cucumber Scenario Outline test for viewing product information,XSP-50,11871,Test,Done,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,Done,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,21/Aug/25 12:20 PM,r1,Functional,UI,,,0,MVP,UX,,"(Cucumber is a tool that executes plain-text functional descriptions as automated tests. The language that Cucumber understands is called *Gherkin*, which is a business-readable, domain-specific language that describes the software’s behavior without detailing how that behavior is implemented.)",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-19,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@63c99ede,,,,,,,,,,,,,,,,,,,,0|i002z3:,,,,,,,,,,,,,,,,,,,10035_*:*_1_*:*_0_*|*_10630_*:*_1_*:*_440,,,,Done,21/Aug/25 12:20 PM
+Exploratory test for viewing products,XSP-49,11870,Test,Done,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,Done,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,21/Aug/25 12:20 PM,r1,Functional,UI,,,0,MVP,UX,,"Charter:
+
+Assess the product viewing experience of our redesigned store site
+
+Using
+
+* Win 11 desktop with Chrome browser at 1920 * 1080 resolution
+
+To discover any issues, especially around accessibility, like Color Contrast and Alt Text Solutions.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-19,XSP-15,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@2e8a525c,,,,,,,,,,,,,,,,,,,,0|i002yv:,,,,,,,,,,,,,,,,,,,10035_*:*_1_*:*_0_*|*_10630_*:*_1_*:*_474,,,,Done,21/Aug/25 12:20 PM
+Generic automated test for adding products,XSP-48,11869,Test,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1,Functional,UI,,,0,MVP,UX,,"(Generic Tests may be used as an abstraction of automated tests, regardless of the testing framework and the technologies/platforms used.)",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-20,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@5f3c74e8,,,,,,,,,,,,,,,,,,,,0|i002yn:,,,,,,,,,,,,,,,,,,,,,,,In Progress,21/Aug/25 12:20 PM
+Generic automated test for searching and filtering products,XSP-47,11868,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1,Functional,UI,,,0,MVP,UX,,,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-20,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@2ab81851,,,,,,,,,,,,,,,,,,,,0|i002yf:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Basic manual test for removing products from the cart,XSP-46,11867,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1,Functional,UI,,,0,MVP,UX,,"*Objective:* Verify the functionality of removing products from the cart and ensure a seamless user experience.
+
+{color:#36b37e}*_We suggest you create these preconditions:_* {color}
+
+*Preconditions:*
+
+# Access to the application's shopping cart.
+# At least one product added to the cart for testing.
+
+{color:#36b37e}*_We suggest you to create these Test Steps:_*{color}
+
+*Test Steps:*
+
+# *Add Product to the Cart:*
+#* Navigate to the product page.
+#* Select a product.
+#* Add the selected product to the cart.
+#* Verify that the product is correctly added to the cart.
+# *Navigate to the Cart:*
+#* Click on the cart icon or navigate to the cart section.
+#* Verify that the cart displays the added product with accurate details (e.g., name, quantity, price).
+# *Remove Product from the Cart:*
+#* Locate the option to remove a product from the cart.
+#* Click on the ""Remove"" or ""Delete"" option next to the added product.
+#* Verify that the product is promptly removed from the cart.
+#* Ensure that the cart total is updated to reflect the removal.
+# *Remove Multiple Products:*
+#* If applicable, add multiple products to the cart.
+#* Remove each product individually from the cart.
+#* Verify that each product is removed successfully, and the cart total is updated accordingly.
+
+*Expected Results:*
+
+* Successful addition of products to the cart.
+* Accurate display of added products in the cart.
+* Successful removal of a single product from the cart.
+* Updated cart total reflecting the removed product.
+* Successful removal of multiple products from the cart.
+* Accurate reflection of edited account details.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-16,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@cc09e2a,,,,,,,,,,,,,,,,,,,,0|i002y7:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Data-driven Cucumber Scenario test for completing the purchase,XSP-45,11866,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1,Functional,NFR,UI,,0,MVP,UX,,"(Cucumber is a tool that executes plain-text functional descriptions as automated tests. The language that Cucumber understands is called *Gherkin*, which is a business-readable, domain-specific language that describes the software’s behavior without detailing how that behavior is implemented.)",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-22,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@11067dcb,,,,,,,,,,,,,,,,,,,,0|i002xz:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Generic automated test 1 for security,XSP-44,11865,Test,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,,,,,,0,NFR,,,"(Generic Tests may be used as an abstraction of automated tests, regardless of the testing framework and the technologies/platforms used.)",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@4ea7fc11,,,,,,,,,,,,,,,,,,,,0|i002xr:,,,,,,,,,,,,,,,,,,,,,,,In Progress,21/Aug/25 12:20 PM
+Generic automated test 2 for security,XSP-43,11864,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1,Functional,NFR,UI,,0,MVP,NFR,UX,"(Generic Tests may be used as an abstraction of automated tests, regardless of the testing framework and the technologies/platforms used.)",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-22,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@4952d597,,,,,,,,,,,,,,,,,,,,0|i002xj:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Generic automated test 1 for performance,XSP-42,11863,Test,Done,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,Done,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,02/Sep/25 11:18 AM,21/Aug/25 12:20 PM,r1,UI,,,,0,NFR,UX,,"(Generic Tests may be used as an abstraction of automated tests, regardless of the testing framework and the technologies/platforms used.)",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-24,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@2cf155f1,,,,,,,,,,,,,,,,,,,,0|i002xb:,,,,,,,,,,,,,,,,,,,10035_*:*_1_*:*_0_*|*_10630_*:*_1_*:*_492,,,,Done,21/Aug/25 12:20 PM
+Manual selection - Regression test set,XSP-41,11862,Test Set,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,02/Sep/25 9:46 AM,,,,,,,0,,,,"A Test Set is a collection of Tests. It often contains detailed instructions or goals as well as information on the configuration to be used during testing.
+
+Test Sets are simple, flat lists of Tests that you can use as a basis for creating Test Executions or Test Plans. Since the Tests are grouped in some logical way, such as grouping all Tests related with regression testing or security, or all Tests for a specific component or some high-level feature/business case, a Test can be part of different Test Sets. Test Sets can also be used as a dynamic way to cover requirements.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@6a5bda30,,,,,,,,,,,,,,,,,,,,0|i002x3:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+JQL Selection - Product Info Test Set,XSP-40,11861,Test Set,Done,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,Done,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,21/Aug/25 12:20 PM,,,,,,0,,,,"A Test Set is a collection of Tests. It often contains detailed instructions or goals as well as information on the configuration to be used during testing.
+
+Test Sets are simple, flat lists of Tests that you can use as a basis for creating Test Executions or Test Plans. Since the Tests are grouped in some logical way, such as grouping all Tests related with regression testing or security, or all Tests for a specific component or some high-level feature/business case, a Test can be part of different Test Sets. Test Sets can also be used as a dynamic way to cover requirements.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@3eb06f53,,,,,,,,,,,,,,,,,,,,0|i002wv:,,,,,,,,,,,,,,,,,,,10035_*:*_1_*:*_0_*|*_10630_*:*_1_*:*_324,,,,Done,21/Aug/25 12:20 PM
+Manual Selection - Security/Performance Test Plan,XSP-39,11860,Test Plan,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,01/Sep/25 1:56 PM,,,,,,,0,,,,"The purpose of a Test Plan is to give you better visibility and management over your Tests.
+
+It provides a table of all the Tests included in the Test Plan and their respective Test Executions.
+
+You can add tests by searching for the “NFR” label.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@3b46896c,,,,,,,,,,,,,,,,,,,,0|i002wn:,,,,,,,,,,,,,,,,,,,,,,,In Progress,21/Aug/25 12:20 PM
+JQL Selection - Highest Priority Test Plan,XSP-38,11859,Test Plan,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,,,,,,0,,,,"The purpose of a Test Plan is to give you better visibility and management over your Tests.
+
+It provides a table of all the Tests included in the Test Plan and their respective Test Executions.
+
+You can add tests by searching for the “Highest” priority",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@2bbf9b75,,,,,,,,,,,,,,,,,,,,0|i002wf:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Security and Performance Automated Test Execution,XSP-37,11858,Test Execution,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,,,,,,0,,,,"A Test Execution is an issue type that aggregates a user-determined collection of Tests. It monitors and verifies if those Tests are working as expected in a target context and environment. The Overall Execution Status, updated as each test is performed, informs you about the progress of the Test Execution, including which tests passed, failed, are being executed or waiting to be performed.
+
+An association between a Test Execution issue and a Test issue is called a *Test Run.* Hence, a Test Execution is a list of Test Runs.
+
+A Test Execution issue can be assigned to a Tester. It is also possible to assign individual Test Runs to several Testers. ",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@5fbbd92b,,,,,,,,,,,,,,,,,,,,0|i002w7:,,,,,,,,,,,,,,,,,,,,,,,In Progress,21/Aug/25 12:20 PM
+Ad-hoc execution for Defect XSPTO-8,XSP-36,11857,Test Execution,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,,,,,,0,,,,"A Test Execution is an issue type that aggregates a user-determined collection of Tests. It monitors and verifies if those Tests are working as expected in a target context and environment. The Overall Execution Status, updated as each test is performed, informs you about the progress of the Test Execution, including which tests passed, failed, are being executed or waiting to be performed.
+
+An association between a Test Execution issue and a Test issue is called a *Test Run.* Hence, a Test Execution is a list of Test Runs.
+
+A Test Execution issue can be assigned to a Tester. It is also possible to assign individual Test Runs to several Testers. ",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@160e42e2,,,,,,,,,,,,,,,,,,,,0|i002vz:,,,,,,,,,,,,,,,,,,,,,,,In Progress,21/Aug/25 12:20 PM
+Cucumber test execution for Product Selection and Purchase,XSP-35,11856,Test Execution,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,,,,,,0,,,,"A Test Execution is an issue type that aggregates a user-determined collection of Tests. It monitors and verifies if those Tests are working as expected in a target context and environment. The Overall Execution Status, updated as each test is performed, informs you about the progress of the Test Execution, including which tests passed, failed, are being executed or waiting to be performed.
+
+An association between a Test Execution issue and a Test issue is called a *Test Run.* Hence, a Test Execution is a list of Test Runs.
+
+A Test Execution issue can be assigned to a Tester. It is also possible to assign individual Test Runs to several Testers. ",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@22cf1524,,,,,,,,,,,,,,,,,,,,0|i002vr:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Store page navigation and usability Test Execution,XSP-34,11855,Test Execution,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,,,,,,0,,,,"A Test Execution is an issue type that aggregates a user-determined collection of Tests. It monitors and verifies if those Tests are working as expected in a target context and environment. The Overall Execution Status, updated as each test is performed, informs you about the progress of the Test Execution, including which tests passed, failed, are being executed or waiting to be performed.
+
+An association between a Test Execution issue and a Test issue is called a *Test Run.* Hence, a Test Execution is a list of Test Runs.
+
+A Test Execution issue can be assigned to a Tester. It is also possible to assign individual Test Runs to several Testers. ",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@18223b6b,,,,,,,,,,,,,,,,,,,,0|i002vj:,,,,,,,,,,,,,,,,,,,,,,,In Progress,21/Aug/25 12:20 PM
+Test Execution for Regression Test Set,XSP-33,11854,Test Execution,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,02/Sep/25 2:27 PM,,,,,,,0,,,,"A Test Execution is an issue type that aggregates a user-determined collection of Tests. It monitors and verifies if those Tests are working as expected in a target context and environment. The Overall Execution Status, updated as each test is performed, informs you about the progress of the Test Execution, including which tests passed, failed, are being executed or waiting to be performed.
+
+An association between a Test Execution issue and a Test issue is called a *Test Run.* Hence, a Test Execution is a list of Test Runs.
+
+A Test Execution issue can be assigned to a Tester. It is also possible to assign individual Test Runs to several Testers. ",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@16cc479e,,,,,,,,,,,,,,,,,,,,0|i002vb:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Import Execution Results from Playwright runs - Test Plan,XSP-32,11853,Test Plan,Done,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,Done,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,21/Aug/25 12:20 PM,,,,,,0,,,,"The purpose of a Test Plan is to give you better visibility and management over your Tests.
+
+It provides a table of all the Tests included in the Test Plan and their respective Test Executions.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@551b7f7e,,,,,,,,,,,,,,,,,,,,0|i002v3:,,,,,,,,,,,,,,,,,,,10035_*:*_1_*:*_0_*|*_10630_*:*_1_*:*_300,,,,Done,21/Aug/25 12:20 PM
+Automated Browser setup,XSP-31,11852,Precondition,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,02/Sep/25 9:45 AM,,,,,,,0,,,,"Preconditions specify the conditions that need to be fulfilled in order to execute a test.
+
+A Precondition is like defining the step ""0"" for your tests. This is very useful in many use cases where you have to start by doing exactly the same thing.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@34b008b7,,,,,,,,,,,,,,,,,,,,0|i002uv:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Manual Mobile device setup,XSP-30,11851,Precondition,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,,,,,,0,,,,"Preconditions specify the conditions that need to be fulfilled in order to execute a test.
+
+A Precondition is like defining the step ""0"" for your tests. This is very useful in many use cases where you have to start by doing exactly the same thing.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@2d065d70,,,,,,,,,,,,,,,,,,,,0|i002un:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Cucumber Mobile device setup,XSP-29,11850,Precondition,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,02/Sep/25 2:25 PM,,,,,,,0,,,,"Preconditions specify the conditions that need to be fulfilled in order to execute a test.
+
+A Precondition is like defining the step ""0"" for your tests. This is very useful in many use cases where you have to start by doing exactly the same thing.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@10dcc767,,,,,,,,,,,,,,,,,,,,0|i002uf:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Iteration- and step-level defect 2,XSP-28,11849,Bug,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,,,,,,0,,,,"||*Action*||*Data*||*Expected Result*||*Actual Result*||
+|Navigate to the store page in Chrome|-|Successful navigation|Landing page is wrong.|
+|Create a profile for user type B|-|Profile is created successfully, and the user is logged in.|User can't login after creation|",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@ee272f4,,,,,,,,,,,,,,,,,,,,0|i002u7:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Bug found in Exploratory Test XSPTO-8,XSP-27,11848,Bug,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,,,,,,0,,,,,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@2bd8c3dd,,,,,,,,,,,,,,,,,,,,0|i002tz:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Iteration- and step-level defect 1,XSP-26,11847,Bug,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,,,,,,0,,,,"||*Action*||*Data*||*Expected Result*||*Actual Result*||
+|Navigate to the store page in Chrome|-|Successful navigation|Landing page is wrong|",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@215f22d0,,,,,,,,,,,,,,,,,,,,0|i002tr:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+"As a registered user, I can manage my account",XSP-25,11846,Story,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1,Functional,UI,,,0,UX,,,"*User Story:* As a registered user, I want the ability to manage my account details easily, So that I can keep my information up-to-date and accurate.
+
+*Acceptance Criteria:*
+
+# On the user interface, there is a visible and accessible account profile section.
+# When I hover over the account profile, a menu or option labeled ""Edit Details"" is displayed.
+# Upon clicking ""Edit Details,"" I am presented with a form or modal where I can adjust my account information.
+# The form or modal includes fields for relevant details such as name, email, password, and any other applicable information.
+# I can make adjustments to the information as needed and save the changes.
+# After saving changes, the system updates my account details accordingly.
+# Confirmation or feedback is provided to notify me of the successful update of my account details.
+
+*Definition of Done:*
+
+* Implementation of a visible and accessible account profile section.
+* Integration of the ""Edit Details"" option within the account profile, triggered by a hover action.
+* Creation of a user-friendly form or modal for adjusting account information.
+* Validation of the form to ensure accuracy and completeness of the updated information.
+* Logic to update the account details in the system database upon user confirmation.
+* Implementation of confirmation or feedback messaging for successful updates.
+* Testing to verify the seamless flow of the entire account management process.
+* Code reviewed and merged into the main branch.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,XSP-53,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@281119f,,,,,,,,,,,,,,,,,,,,0|i002tj:,,,,,,,Sprint 1,,,,,,,,,,,,,11829,XSP-8,User Profile Feature,To Do,21/Aug/25 12:20 PM
+"As a guest, I can navigate to the store home page",XSP-24,11845,Story,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,29/Aug/25 2:33 PM,,r1,UI,,,,0,UX,,,"*User Story:* As a guest user, I want to see a curated and engaging home page experience when I navigate to the base URL, So that I can quickly discover popular items, explore categories, find items on sale, and have the option to create an account or log in.
+
+*Acceptance Criteria:*
+
+# When a guest user accesses the base URL, the home page presented must be Version A.
+# Version A of the home page includes:
+#* A visually appealing list of popular items and categories.
+#* Clearly highlighted items currently on sale.
+#* Prompts inviting the user to create a new account.
+#* Prompts facilitating the user login process.
+# The displayed home page should not vary for different guest users accessing the base URL.
+# The functionality should be responsive, ensuring an optimal viewing experience across different devices.
+
+*Definition of Done:*
+
+* Implementation of the logic to display home page Version A.
+* Testing conducted to verify that the correct version is displayed for guest users.
+* The user interface is visually consistent and functional across various devices.
+* Code reviewed and merged into the main branch.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,XSP-42,XSP-55,XSP-56,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@7d5c7f8f,,,,,,,,,,,,,,,,,,,,0|i002tb:,,,,,,,Sprint 1,,,,,,,,,,,,,11829,XSP-8,User Profile Feature,In Progress,21/Aug/25 12:20 PM
+"As a guest, I can create an account and log in",XSP-23,11844,Story,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1,Functional,UI,,,0,UX,,,"*User Story:* As a registered user, I want to see home page Version B displayed after successfully logging in, So that I can access personalized content, specifically information related to my past purchases.
+
+*Acceptance Criteria:*
+
+# After successfully logging in, I am directed to home page Version B.
+# Version B includes a section displaying information about my past purchases.
+# The past purchase information is accurate and corresponds to my account history.
+# The overall home page layout and functionality are visually consistent and responsive across different devices.
+
+*Definition of Done:*
+
+* Implementation of the account creation process with manual form filling.
+* Integration of the confirmation email generation and delivery mechanism.
+* Logic implemented to redirect users to home page Version B after successful login.
+* Testing conducted to validate the entire user flow, including confirmation email receipt and accurate presentation of Version B.
+* Code reviewed and merged into the main branch.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,XSP-54,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@7e2beaa6,,,,,,,,,,,,,,,,,,,,0|i002t3:,,,,,,,Sprint 1,,,,,,,,,,,,,11829,XSP-8,User Profile Feature,In Progress,21/Aug/25 12:20 PM
+"As a guest or registered user, I can pay and complete the purchase",XSP-22,11843,Story,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,02/Sep/25 10:43 AM,,r1,Functional,NFR,UI,,0,MVP,UX,,"*User Story:* As a guest or registered user, I want the ability to securely pay and complete my purchase, So that I can finalize my order with ease and confidence.
+
+*Acceptance Criteria:*
+
+# *Payment Options:*
+#* Major credit cards (e.g., Visa, MasterCard, American Express) and PayPal are the supported payment methods in Release 1.
+#* During the checkout process, users can select their preferred payment method from the available options.
+# *Secure Payment Process:*
+#* The payment process is conducted through a secure and encrypted connection.
+#* Users are prompted to enter their payment details, including credit card information or PayPal credentials.
+# *Guest and Registered User Support:*
+#* Both guest and registered users can proceed with the payment and purchase completion.
+#* Registered users have the additional option to securely store their payment details for future transactions.
+# *Secure Storage for Registered Users:*
+#* Registered users can choose to securely store their payment details for future purchases.
+#* The stored payment details are encrypted and comply with industry-standard security measures.
+# *Order Confirmation:*
+#* Upon successful payment, users receive a confirmation message or email detailing the order summary, including purchased items, quantities, and total cost.
+#* The order confirmation provides users with a reference for their completed purchase.
+
+*Definition of Done:*
+
+* Implementation of secure payment processing with support for major credit cards and PayPal.
+* User interface design that clearly presents payment options and guides users through the payment process.
+* Integration of secure storage functionality for payment details for registered users.
+* Encryption of stored payment details to meet security standards.
+* Testing to validate the secure payment process and storage functionality.
+* Order confirmation mechanism implemented, providing users with relevant details.
+* Training or documentation provided to customer support regarding payment-related inquiries.
+* Code reviewed and merged into the main branch.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,XSP-43,XSP-3,XSP-5,XSP-1,XSP-10,XSP-7,XSP-45,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@2521870a,,,,,,,,,,,,,,,,,,,,0|i002sv:,,,,,,,Sprint 1,,,,,,,,,,,,,11825,XSP-4,Checkout Feature,In Progress,21/Aug/25 12:20 PM
+"As a registered user, I can compare a product to my past purchases",XSP-21,11842,Story,Done,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,Done,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,21/Aug/25 12:20 PM,r1.1,Functional,UI,,,0,UX,,,"*User Story:* As a registered user, I want the ability to compare a product to my past purchases, So that I can make informed decisions based on my buying history.
+
+*Acceptance Criteria:*
+
+# On the product detail page, there is a visible and accessible option to initiate product comparison.
+# The product comparison feature allows me to select and compare the current product with items from my past purchases.
+# The comparison results are displayed in a clear and concise format, highlighting similarities and differences between the selected product and past purchases.
+# If no past purchases are available for comparison, the system provides a user-friendly message indicating the absence of relevant data.
+# The comparison feature is responsive and functions seamlessly across different devices.
+# Clicking on a specific aspect of the comparison (e.g., price, specifications) provides detailed information for a deeper analysis.
+
+*Definition of Done:*
+
+* Implementation of a visible and accessible product comparison option on the product detail page.
+* Integration of the logic to retrieve and compare the selected product with the user's past purchases.
+* Development of a clear and user-friendly presentation format for comparison results.
+* Implementation of a responsive design for the product comparison feature.
+* Inclusion of informative messages when no past purchases are available for comparison.
+* Testing to verify the seamless functionality of the product comparison feature.
+* Code reviewed and merged into the main branch.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@197e0bdc,,,,,,,,,,,,,,,,,,,,0|i002sn:,,,,,,,Sprint 1,,,,,,,,,,,,10035_*:*_1_*:*_0_*|*_10630_*:*_1_*:*_346,11827,XSP-6,Item Browsing Feature,Done,21/Aug/25 12:20 PM
+"As a guest or registered user, I can add products to the cart",XSP-20,11841,Story,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1,Functional,UI,,,0,MVP,UX,,"*User Story:* As both a guest and a registered user, I want the ability to add products to the cart, So that I can conveniently gather items for purchase. Additionally, I need the capability to search for products and apply filters to streamline my shopping experience.
+
+*Acceptance Criteria:*
+
+# *Adding Products to the Cart:*
+#* On the product detail page, there is a visible and accessible ""Add to Cart"" button.
+#* Clicking the ""Add to Cart"" button adds the selected product to the user's shopping cart.
+#* The cart icon should display an updated count of the items added.
+#* Users can add multiple products to the cart, and the contents persist across sessions for registered users.
+#* For guest users, cart contents persist as long as the session is active.
+# *Product Search:*
+#* There is a prominent search bar on the store interface.
+#* Users can enter search queries to find specific products.
+#* The search functionality supports partial matches, synonyms, or related terms for improved results.
+#* Search results are displayed in a clear and organized manner, allowing users to identify relevant products.
+# *Product Filtering:*
+#* Users can apply filters based on various criteria (e.g., category, price range, brand).
+#* Filters should be easily accessible and adjustable.
+#* Filtered results dynamically update based on the selected criteria.
+#* Users can clear filters to view the complete product catalog.
+
+*Definition of Done:*
+
+* Implementation of the ""Add to Cart"" functionality on the product detail page.
+* Integration of the logic to update the cart contents and count upon adding products.
+* Development of a visible and responsive search bar on the store interface.
+* Implementation of robust search functionality with partial matching and related term support.
+* Inclusion of product filtering options with a user-friendly interface.
+* Dynamic updating of search results and filtered products on the page.
+* Testing to ensure seamless execution of adding products, search, and filtering features.
+* Code reviewed and merged into the main branch.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,XSP-48,XSP-47,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@152bc6cb,,,,,,,,,,,,,,,,,,,,0|i002sf:,,,,,,,Sprint 1,,,,,,,,,,,,,11827,XSP-6,Item Browsing Feature,In Progress,21/Aug/25 12:20 PM
+"As a guest or registered user, I can view product information and pricing",XSP-19,11840,Story,Done,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,Done,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,21/Aug/25 2:19 PM,21/Aug/25 12:20 PM,r1,Functional,UI,,,0,MVP,UX,,"*User Story:* As a guest or registered user, I want to effortlessly access detailed product information and pricing on the system to determine if the product aligns with my needs. Additionally, registered users should receive enhanced details on the product page.
+
+*Acceptance Criteria:*
+
+# As a guest, I should be able to navigate to the product page or the relevant section for the desired product on the system.
+# As a registered user, I should have the same ability to access basic product information and pricing when logged into my account.
+# The product page should provide an overview, including the product name, category, and a brief description, for both guest and registered users.
+# Detailed product information, such as specifications, features, and technical details, should be accessible to both guest and registered users.
+# Pricing information, including any applicable discounts, promotions, or bundle options, should be clearly displayed for both guest and registered users.
+# The availability status of the product (e.g., in stock, out of stock) should be indicated for both guest and registered users.
+# Additional details, such as product images, videos, and customer reviews (if available), should be accessible to both guest and registered users.
+# If the product allows for customization (e.g., color options, size variations), users should be able to view and select these options, available for both guest and registered users.
+# Registered users should receive extra details on the product page, providing them with additional insights or features beyond what is presented to guest users.
+# The system should gracefully handle any technical issues related to the unavailability of product information or pricing for both guest and registered users.
+# For registered users, the system may save viewed products in their browsing history or wishlist for future reference.
+
+*Definition of Done:*
+
+* Basic product information and pricing are accessible to both guest and registered users.
+* Registered users receive additional details on the product page, enhancing their understanding of the product.
+* The system provides a seamless and intuitive user interface for navigating and viewing product details.
+* Pricing information is accurate and reflective of any changes promptly.
+* The system complies with regional or industry regulations regarding the display of product pricing and information.
+* Comprehensive testing, including both positive and negative scenarios, has been conducted to ensure a reliable user experience.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,XSP-50,XSP-51,XSP-49,XSP-52,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@61fadd15,,,,,,,,,,,,,,,,,,,,0|i002s7:,,,,,,,Sprint 1,,,,,,,,,,,,10035_*:*_1_*:*_0_*|*_10630_*:*_1_*:*_296,11827,XSP-6,Item Browsing Feature,Done,21/Aug/25 12:20 PM
+"As a guest, I can create the account via SSO with Google or Facebook",XSP-18,11839,Story,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1.1,Functional,NFR,UI,,0,UX,,,"*User Story:*
+As a guest user, the system allows for seamless and convenient account creation by leveraging Single Sign-On (SSO) functionality through popular social media platforms such as Google or Facebook. This use case outlines the steps and benefits of enabling users to create accounts effortlessly using their existing credentials from these platforms.
+
+*Preconditions:*
+
+* The guest user has access to a valid Google or Facebook account.
+* The guest user is on the account creation page of the system.
+
+*Basic Flow:*
+
+# *Initiating Account Creation:*
+#* The guest user clicks on the option to create an account on the system.
+#* The system presents the user with the choice to create an account using Google or Facebook.
+# *SSO Authentication:*
+#* The guest user selects either Google or Facebook as their preferred authentication method.
+#* The system redirects the user to the chosen platform for authentication.
+# *Authorization and Permissions:*
+#* The user logs in to their Google or Facebook account and grants necessary permissions to the system.
+#* The system receives the authentication token and user information.
+# *Account Information Retrieval:*
+#* The system retrieves relevant account information from the authentication response, such as user name and email.
+# *Account Creation:*
+#* The system uses the retrieved information to create a new account for the guest user.
+#* If the email is not already associated with an existing account, a new account is created.
+# *User Profile Setup (Optional):*
+#* The system may provide an optional step for the user to complete their profile setup (e.g., add a profile picture, set preferences).
+# *Account Created Confirmation:*
+#* The system confirms successful account creation to the user.
+
+*Postconditions:*
+
+* The guest user now has a registered account on the system, linked to their Google or Facebook credentials.
+* The user can log in subsequently using the selected SSO method.
+
+*Alternative Flow:*
+
+* If the guest user cancels the SSO process at any step, they should be redirected to the regular account creation process using a unique email and password.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@189ca587,,,,,,,,,,,,,,,,,,,,0|i002rz:,,,,,,,,,,,,,,,,,,,,11829,XSP-8,User Profile Feature,To Do,21/Aug/25 12:20 PM
+"As a store employee, I want to see pre-built sales dashboards in internal BI tool",XSP-17,11838,Story,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1.1,Functional,,,,0,Internal,,,"*User Story:* As a store employee, I want access to pre-built sales dashboards within our internal Business Intelligence (BI) tool, So that I can efficiently monitor and analyze key sales metrics to inform decision-making.
+
+*Acceptance Criteria:*
+
+# *Dashboard Integration:*
+#* Integration of pre-built sales dashboards into the internal BI tool.
+#* The dashboards cover essential sales metrics, such as revenue, units sold, top-selling products, and customer demographics.
+#* Access to the pre-built dashboards is seamless and available within the BI tool's interface.
+# *Real-time Data:*
+#* The pre-built sales dashboards display real-time data, providing up-to-the-minute insights.
+#* Data synchronization with the BI tool occurs at frequent intervals to ensure accuracy and timeliness.
+# *Customization Options:*
+#* The ability to customize and tailor the pre-built sales dashboards to specific business needs.
+#* Customization may include adjusting time frames, adding or removing specific metrics, and applying filters.
+# *User Training and Documentation:*
+#* Training sessions or documentation provided to store employees on how to effectively utilize the pre-built sales dashboards.
+#* Clear guidance on interpreting various metrics and using the customization features.
+# *Security and Access Control:*
+#* Implementation of security measures to ensure that only authorized employees have access to the sales dashboards.
+#* Access control features allowing management to restrict or grant access based on roles and responsibilities.
+
+*Definition of Done:*
+
+* Successful integration of pre-built sales dashboards within the internal BI tool.
+* Real-time data synchronization and display in the dashboards.
+* Customization options fully functional and user-friendly.
+* Training sessions or documentation provided to employees.
+* Security measures implemented and access controls configured.
+* Testing to validate the functionality and responsiveness of the dashboards.
+* Code reviewed and merged into the main branch.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@3f2c5a,,,,,,,,,,,,,,,,,,,,0|i002rr:,,,,,,,,,,,,,,,,,,,,11823,XSP-2,Improved Analytics Feature,To Do,21/Aug/25 12:20 PM
+"As a guest or registered user, I can remove products from the cart at checkout",XSP-16,11837,Story,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1,Functional,UI,,,0,MVP,UX,,"*User Story:* As a guest or registered user, I want the ability to remove products from the cart during the checkout process, So that I can easily adjust my selection before completing the purchase.
+
+*Acceptance Criteria:*
+
+# *Visibility of Cart Contents:*
+#* The cart contents are clearly displayed during the checkout process, showing the selected products, quantities, and total cost.
+#* Each product in the cart has a visible ""Remove"" or ""Delete"" option.
+# *Intuitive Removal Process:*
+#* Clicking the ""Remove"" or ""Delete"" option removes the corresponding product from the cart instantly.
+#* Removal action is accompanied by a confirmation prompt to prevent accidental removal.
+# *Real-time Cart Update:*
+#* The cart total and product list are updated in real-time after a product is removed.
+#* Users can easily verify the changes made to their cart during the checkout process.
+# *Accessibility for Both Guest and Registered Users:*
+#* Both guest and registered users have the ability to remove products from the cart during checkout.
+#* Registered users' cart adjustments are reflected in their account for future sessions.
+
+*Definition of Done:*
+
+* Implementation of a visible and accessible ""Remove"" or ""Delete"" option for each product in the cart.
+* Integration of a real-time update mechanism to reflect changes in the cart instantly.
+* Implementation of a confirmation prompt to prevent accidental removal.
+* Seamless functionality for both guest and registered users.
+* Persistent cart adjustments for registered users across sessions.
+* Testing to verify the smooth removal process and real-time updates.
+* Code reviewed and merged into the main branch.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,XSP-46,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@562ba314,,,,,,,,,,,,,,,,,,,,0|i002rj:,,,,,,,Sprint 1,,,,,,,,,,,,,11825,XSP-4,Checkout Feature,In Progress,21/Aug/25 12:20 PM
+"As a guest or registered user, I search for products then filter and/or sort results",XSP-15,11836,Story,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1,Functional,UI,,,0,MVP,UX,,"*User Story:* As a guest or registered user, I want the ability to search for products, filter the results, and/or sort the displayed items, so that I can easily find and choose products that match my preferences.
+
+*Acceptance Criteria:*
+
+# *Product Search:*
+#* There is a clearly visible and accessible search bar on the product page.
+#* The search bar allows users to input keywords or phrases to find relevant products.
+#* The search results are displayed in real-time as users type into the search bar.
+#* The search feature considers product names, descriptions, and relevant metadata.
+# *Filtering and Sorting:*
+#* Users can filter search results based on predefined categories (e.g., price range, product type, brand).
+#* The filtering options are presented in an intuitive and user-friendly interface.
+#* Users can apply multiple filters simultaneously for a refined product selection.
+#* Sorting options (e.g., by relevance, price low to high, price high to low) are available to organize the displayed products.
+# *User Type Considerations:*
+#* Both guest and registered users have access to the search, filter, and sort functionalities.
+#* Registered users' search and filter preferences are saved for future sessions.
+#* Guest users can use the features without the need for account creation.
+
+*Definition of Done:*
+
+* Implementation of a visible and accessible search bar on the product page.
+* Real-time search results display as users type into the search bar.
+* Integration of filtering options for categories such as price range, product type, and brand.
+* Implementation of sorting options for organizing search results.
+* Persistence of user search and filter preferences for registered users.
+* User interface design that is intuitive and responsive across different devices.
+* Testing to verify the seamless functionality of search, filter, and sort features.
+* Code reviewed and merged into the main branch.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,XSP-49,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@5102b090,,,,,,,,,,,,,,,,,,,,0|i002r3:,,,,,,,Sprint 1,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+Multi-version test for Discount Code,XSP-14,11835,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1.1,Functional,UI,,,0,,,,"*Objectives:*
+
+* Verify successful application of valid discount codes.
+* Ensure accurate discount calculation and reflection in order totals.
+
+*Steps:*
+
+# Add one or more items to the shopping cart.
+# Proceed to the checkout page.
+# Locate the designated field for entering a discount code.
+# Enter a valid discount code.
+# Click the ""Apply"" button or similar option.
+
+*Expected Result:*
+
+# The discount code is validated successfully.
+#* The applied discount is reflected in the order total, with a breakdown showing the original price and discount amount.
+
+{color:#36b37e}*Within this test we are using Test Case Versioning.*{color}
+
+Test cases evolve when requirements change, or improvements are made to the application under test. Although Xray logs test specification changes in the Jira history, it is not easy to revert to a specific test case version. With Test case versioning, you can now create multiple versions of the same Test allowing you to:
+
+* Mark specific milestones of the Test with versions
+* View all previous Test versions and revert to a particular version if needed.
+* Have multiple active versions simultaneously, *even of different Test Types*, as you can execute them all independently.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@5caffd79,,,,,,,,,,,,,,,,,,,,0|i002rb:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+"As a store employee, I want to see more analytics details via Hubspot integration",XSP-13,11834,Story,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:20 PM,21/Aug/25 12:20 PM,,,r1.1,Functional,,,,0,Internal,,,"*User Story:* As a store employee, I want to access more detailed analytics information via HubSpot integration, So that I can make informed decisions and enhance the overall performance of the store.
+
+*Acceptance Criteria:*
+
+# *HubSpot Integration:*
+#* The store's analytics system is integrated with HubSpot for data synchronization.
+#* HubSpot API credentials or authentication mechanisms are securely implemented.
+# *Expanded Analytics Dashboard:*
+#* A dedicated section is added to the analytics dashboard for HubSpot-specific metrics.
+#* The expanded section includes key performance indicators (KPIs) such as lead generation, customer engagement, and conversion rates.
+# *Customer Journey Tracking:*
+#* The analytics system captures and displays the customer journey data from HubSpot.
+#* Employee access to customer interactions, touchpoints, and behaviors is facilitated through the integrated analytics dashboard.
+# *Lead Conversion Monitoring:*
+#* Detailed insights into lead conversions, including the source of leads and conversion paths, are provided.
+#* Store employees can track the effectiveness of marketing campaigns and customer acquisition strategies.
+# *Sales Funnel Analysis:*
+#* The integration enables the analysis of the sales funnel, from lead acquisition to successful purchases.
+#* Store employees can identify potential bottlenecks and optimize the sales process.
+# *Customizable Analytics Views:*
+#* The analytics dashboard allows employees to customize views based on specific metrics and timeframes.
+#* Customization features include date ranges, segmentation, and comparative analysis.
+
+*Definition of Done:*
+
+* Successful integration of the store's analytics system with HubSpot.
+* Implementation of a dedicated section on the analytics dashboard for HubSpot metrics.
+* Capture and display of customer journey data, lead conversion details, and sales funnel analytics.
+* Secure implementation of HubSpot API credentials or authentication mechanisms.
+* User interface design that is intuitive and responsive for store employees.
+* Testing to ensure the accurate synchronization of data between the store's analytics system and HubSpot.
+* Code reviewed and merged into the main branch.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@6854206f,,,,,,,,,,,,,,,,,,,,0|i002qv:,,,,,,,,,,,,,,,,,,,,11823,XSP-2,Improved Analytics Feature,To Do,21/Aug/25 12:20 PM
+Manual test for default payment options,XSP-12,11833,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:19 PM,21/Aug/25 12:19 PM,,,r1,Functional,,,,0,,,,"*Test Objectives:*
+
+* Verify functionality of all offered payment methods (credit card, debit card, net banking, digital wallets etc.)
+* Ensure a secure and encrypted payment process
+* Check for usability and clarity of the preferred payment flow
+
+h4. *Test Steps:*
+
+# Access user account settings (if applicable) or the checkout page.
+# Locate the section for managing payment methods.
+# Add at least two different valid payment methods (e.g., credit card 1, credit card 2).
+# Identify the option to set a default payment method.
+# Select one of the added payment methods as the default
+
+h4. *Expected Result:*
+
+The chosen payment method is marked as the default (e.g., visually highlighted, displayed first on the list).
+
+If access to backend systems is available, verify the successful transaction details.
+
+{color:#36b37e}*Test Parameterization:*{color}
+
+Test parameterization is a powerful practice that allows the same test to be executed multiple times with different parameters. Parameters are similar to input values (variables) that can change with each execution.
+
+Without the ability to define parameterized tests, all values must be hard-coded into the specification, which makes the test static and difficult to modify. Static tests lead to a lot of redundancy since you need to define and clone the same test for the different combinations of values needed to cover different scenarios or variations of the same test.
+
+By extracting the variability of the test specification into a table of test inputs and verifiable outputs, we are effectively doing *data-driven testing*. Ideally, these tests are automated. However, this might not be always possible or viable and manual tests can take advantage of this methodology as well.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@5f9b8179,,,,,,,,,,,,,,,,,,,,0|i002qn:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:20 PM
+"As a registered user, I can log out of my account",XSP-11,11832,Story,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:19 PM,21/Aug/25 12:19 PM,02/Sep/25 11:10 AM,,,,,,,0,MVP,UX,,"*User Story:* As a registered user, 
+
+I want the ability to log out of my account, 
+
+So that I can secure my session and protect my privacy.
+
+*Acceptance Criteria:*
+
+# On the user interface, there is a visible and accessible option to log out of my account.
+# Upon clicking the ""Log Out"" option, the system logs me out and terminates my active session.
+# After successful logout, I am redirected to home page A.
+# Home page A is displayed in its entirety, with all relevant components and features visible.
+# Attempting to access restricted user-specific content after logout should prompt a login screen.
+
+*Definition of Done:*
+
+* Implementation of a visible and accessible ""Log Out"" option on the user interface.
+* Integration of the logic to terminate the user's session upon clicking ""Log Out.""
+* Development of a mechanism to redirect users to home page A after successful logout.
+* Verification that home page A is displayed with all its components after redirection.
+* Implementation of security measures to restrict access to user-specific content post-logout.
+* Testing to ensure the seamless execution of the logout process and proper home page redirection.
+* Code reviewed and merged into the main branch.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@55b8fea8,,,,,,,,,,,,,,,,,,,,0|i002qf:,,,,,,,Sprint 1,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:19 PM
+PaymentTest_5_MC,XSP-10,11831,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:19 PM,21/Aug/25 12:20 PM,29/Aug/25 2:37 PM,,r1,Functional,NFR,UI,,0,MVP,UX,,"Validate the calculation is successful for Initial Amount = 5000, IntRate = 8.00%, Periodic Investment = $10,000.00, Frequency = Semi-Annually, Years Invested = 1, Federal Tax Rate = 50.10%
+
+(Generic Tests may be used as an abstraction of automated tests, regardless of the testing framework and the technologies/platforms used.)",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-22,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@7fb1930d,,,,,,,,,,,,,,,,,,,,0|i002q7:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:19 PM
+"As a guest, I can change the language of the store",XSP-9,11830,Story,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:19 PM,01/Sep/25 3:37 PM,02/Sep/25 11:08 AM,,r1.1,UI,,,,0,,,,"*User Story:* As a guest user, I want the ability to change the language of the store interface, So that I can navigate and engage with the content in my preferred language.
+
+*Acceptance Criteria:*
+
+# On the store interface, there is a visible and accessible option to change the language.
+# The language selection option is labeled appropriately, indicating its purpose (e.g., ""Language"" or ""Language Selector"").
+# Upon clicking the language selection option, a dropdown or menu is displayed, showing available language options.
+# In the follow-up release, the system supports English, Chinese, and French as language options.
+# Selection of a language should dynamically update the interface to display content in the chosen language.
+# The selected language preference should persist across different pages and sessions for the guest user.
+
+*Definition of Done:*
+
+* Implementation of a visible and accessible language selection option on the store interface.
+* Integration of language options for English, Chinese, and French in the system.
+* Development of a responsive dropdown or menu for language selection.
+* Dynamic updating of the interface content based on the selected language.
+* Persistence of the selected language preference for the guest user across sessions.
+* Testing to verify the functionality of language selection and content display.
+* Code reviewed and merged into the main branch.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,XSP-59,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@13a49683,,,,,,,,,,,,,,,,,,,,0|i002pz:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:19 PM
+User Profile Feature,XSP-8,11829,Epic,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:19 PM,21/Aug/25 12:19 PM,,,,,,,,0,MVP,UX,,Collection of requirements related to creating and managing a User Profile for logged in users. It also includes handling of the “guest” experience.,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@447d9afd,,,,,,,,ghx-label-14,,To Do,,,,,dark_orange,,,,,0|i002pr:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:19 PM
+PaymentTest_4_Visa,XSP-7,11828,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:19 PM,21/Aug/25 12:20 PM,,,r1,Functional,NFR,UI,,0,MVP,UX,,"Validate the calculation is successful for Initial Amount = 100000, IntRate = 3.00%, Periodic Investment = $1,000.00, Frequency = Annually, Years Invested = 1, Federal Tax Rate = 0%
+
+(Generic Tests may be used as an abstraction of automated tests, regardless of the testing framework and the technologies/platforms used.)",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-22,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@3930af68,,,,,,,,,,,,,,,,,,,,0|i002pj:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:19 PM
+Item Browsing Feature,XSP-6,11827,Epic,Done,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,Done,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:19 PM,21/Aug/25 12:19 PM,21/Aug/25 2:23 PM,21/Aug/25 12:19 PM,,,,,,0,MVP,UX,,"The Item Browsing Feature focuses on providing a seamless and comprehensive experience for users, whether they are guests or registered users, aiming to enhance the overall shopping experience. This feature includes the ability to add products to the cart, view detailed product information and pricing, and empower registered users with a product comparison feature tailored to their past purchases.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@e173643,,,,,,,,ghx-label-4,,To Do,,,,,dark_blue,,,,,0|i002pb:,,,,,,,Sprint 1,,,,,,,,,,,,10035_*:*_1_*:*_0_*|*_10630_*:*_1_*:*_344,,,,Done,21/Aug/25 12:19 PM
+PaymentTest_3_AE,XSP-5,11826,Test,In Progress,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:19 PM,28/Aug/25 11:20 AM,29/Aug/25 2:38 PM,,r1,Functional,NFR,UI,,0,MVP,UX,,"Validate the calculation is successful for Initial Amount = 15001, IntRate = 7.00%, Periodic Investment = $100.00, Frequency = Monthly, Years Invested = 3, Federal Tax Rate = 50.10%
+
+(Generic Tests may be used as an abstraction of automated tests, regardless of the testing framework and the technologies/platforms used.)",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-22,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@77b39627,,,,,,,,,,,,,,,,,,,,0|i002p3:,,,,,,,,,,,,,,,,,,,,,,,In Progress,28/Aug/25 11:20 AM
+Checkout Feature,XSP-4,11825,Epic,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:19 PM,21/Aug/25 12:19 PM,,,,,,,,0,,,,"The Checkout Feature focuses on providing a streamlined and user-friendly process for both guests and registered users to finalize their purchases. This epic includes the ability to remove products from the cart during the checkout process and facilitates a seamless payment experience, allowing users to pay and successfully complete their transactions.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@5f31505e,,,,,,,,ghx-label-10,,To Do,,,,,blue,,,,,0|i002ov:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:19 PM
+PaymentTest_2_PayPal,XSP-3,11824,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:19 PM,02/Sep/25 10:25 AM,02/Sep/25 10:41 AM,,r1,Functional,NFR,UI,,0,MVP,UX,,"Validate the calculation is successful for Initial Amount = 5001, IntRate = 6.00%, Periodic Investment = $37.50, Frequency = Bi-Weekly, Years Invested = 25, Federal Tax Rate = 24.50%
+
+(Generic Tests may be used as an abstraction of automated tests, regardless of the testing framework and the technologies/platforms used.)",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,XSP-64,,,,,,,,,,,XSP-22,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@63c6ef3f,,,,,,,,,,,,,,,,,,,,0|i002on:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:19 PM
+Improved Analytics Feature,XSP-2,11823,Epic,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:19 PM,21/Aug/25 12:19 PM,,,,,,,,0,Internal,,,"As a user, I want to leverage on enhanced analytics feature to gain deeper insights and make informed decisions based on our data. This epic aims to introduce a pre-built reports for sales analytics and improved details from Hubspot integration, providing users with advanced visualization, improved processing speeds, and real-time updates.",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@54d4682a,,,,,,,,ghx-label-12,,To Do,,,,,grey,,,,,0|i002of:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:19 PM
+PaymentTest_1_MC,XSP-1,11822,Test,To Do,XSP,Xray Sample Project - Online Store,software,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,Medium,,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,21/Aug/25 12:19 PM,21/Aug/25 12:20 PM,01/Sep/25 1:53 PM,,r1,Functional,NFR,UI,,0,MVP,UX,,"Validate the calculation is successful for Initial Amount = 100, IntRate = 1.00%, Periodic Investment = $0.00, Frequency = Weekly, Years Invested = 1, Federal Tax Rate = 0%
+
+(Generic Tests may be used as an abstraction of automated tests, regardless of the testing framework and the technologies/platforms used.)",,Madara,712020:b106c09d-43bf-45d7-a134-43dfa6e97c2f,,,,,,,,,,,,,,,,,,,,,,,,XSP-22,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@3fbdde39,,,,,,,,,,,,,,,,,,,,0|i002o7:,,,,,,,,,,,,,,,,,,,,,,,To Do,21/Aug/25 12:19 PM
+Xiaomi t75A TV BT兼容性问题处理,XS-1,10216,Task,Done,XS,Xiaomi S29,software,Gracy Huang,712020:252a0860-0a3e-429f-868f-ea41233bf04f,,Medium,Done,,,Gracy Huang,712020:252a0860-0a3e-429f-868f-ea41233bf04f,Gracy Huang,712020:252a0860-0a3e-429f-868f-ea41233bf04f,16/May/25 11:56 AM,02/Jul/25 11:07 AM,14/Jun/25 4:40 PM,02/Jul/25 11:07 AM,,,,,,0,,,,,,Gracy Huang,712020:252a0860-0a3e-429f-868f-ea41233bf04f,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@184f9692,,,,,,,,,,,,,,,,,,,,0|i000i7:,,,,,,,,,,,,,,,,,,,10143_*:*_1_*:*_337_*|*_10144_*:*_1_*:*_0,,,,Done,02/Jul/25 11:07 AM
+（示例）记录客户互动,CRM-5,10004,Task,In Progress,CRM,客户关系管理系统,software,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,,Medium,,,,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,07/Apr/25 9:45 AM,07/Apr/25 9:45 AM,,,,,,,,0,,,,实施客户互动的日志记录。,,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@759dec73,,,,,,,,,,,,,,,,,,,,0|i0000n:,,,,,,,,,,,,,,,,,,,,10001,CRM-2,（示例）客户互动追踪,In Progress,07/Apr/25 9:45 AM
+（示例）用户注册,CRM-6,10005,Task,Done,CRM,客户关系管理系统,software,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,,Medium,Done,,,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,07/Apr/25 9:45 AM,07/Apr/25 9:45 AM,,07/Apr/25 9:45 AM,,,,,,0,,,,实施用户注册功能。,,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@115bdbd4,,,,,,,,,,,,,,,,,,,,0|i0000f:,,,,,,,,,,,,,,,,,,,10000_*:*_1_*:*_531_*|*_10002_*:*_1_*:*_0,10000,CRM-1,（示例）用户管理,Done,07/Apr/25 9:45 AM
+（示例）用户角色分配,CRM-4,10003,Task,In Progress,CRM,客户关系管理系统,software,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,,Medium,,,,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,07/Apr/25 9:45 AM,07/Apr/25 9:45 AM,,,,,,,,0,,,,创建功能，以便为用户分配角色。,,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@58cfdd96,,,,,,,,,,,,,,,,,,,,0|i00007:,,,,,,,,,,,,,,,,,,,,10000,CRM-1,（示例）用户管理,In Progress,07/Apr/25 9:45 AM
+（示例）生成互动报告,CRM-3,10002,Task,To Do,CRM,客户关系管理系统,software,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,,Medium,,,,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,07/Apr/25 9:45 AM,07/Apr/25 9:45 AM,,,,,,,,0,,,,开发客户互动报告功能。,,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@d61ba72,,,,,,,,,,,,,,,,,,,,0|i00007:,,,,,,,,,,,,,,,,,,,,10001,CRM-2,（示例）客户互动追踪,To Do,07/Apr/25 9:45 AM
+（示例）客户互动追踪,CRM-2,10001,长篇故事,To Do,CRM,客户关系管理系统,software,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,,Medium,,,,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,07/Apr/25 9:45 AM,07/Apr/25 9:45 AM,,,,,,,21/Apr/25 12:00 AM,0,,,,追踪和管理客户互动与沟通。,,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@d0f33cb,,,,,,,,,,,,,,,,,,,,0|hzzzzz:,,,,,,,,,,,,,,,,,,,,,,,To Do,07/Apr/25 9:45 AM
+（示例）用户管理,CRM-1,10000,长篇故事,To Do,CRM,客户关系管理系统,software,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,,Medium,,,,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,07/Apr/25 9:45 AM,07/Apr/25 9:45 AM,,,,,,,14/Apr/25 12:00 AM,0,,,,在 CRM 系统内管理用户帐户和权限。,,东声（惠州市）电子有限公司,712020:e72f203b-3de9-400b-9982-60f8c61edc8b,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@153f98c6,,,,,,,,,,,,,,,,,,,,0|hzzzzz:,,,,,,,,,,,,,,,,,,,,,,,To Do,07/Apr/25 9:45 AM
